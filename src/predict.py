@@ -25,9 +25,17 @@ def predict_single(text, threshold=0.5):
 
 if __name__ == "__main__":
     examples = [
-        "Rs 450 debited from your account",
-        "Your cashback of Rs. 50 credited",
-        "i guess 500 rupees will debit from your account",
+        "Dear UPI User, UPI AutoPay for GOOGLE INDIA DIGITAL SERVICES PVT LTD debit of Rs.89.00 is scheduled on .19/07/25, 4928bc025d3643b68b7569ac6891f183@okaxis. Please ensure sufficient balance in your account. -SBI",
+        "Dear UPI user A/C X6926 debited by 60.0 on date 28Jul25 trf to SHIZEN BLISS LAB Refno 176664502095. If not u? call 1800111109. -SBI",
+        "Sent Rs.236.00 From HDFC Bank A/C *7061 To CRED Club On 30/07/25 Ref 557726192780 Not You? Call 18002586161/SMS BLOCK UPI to 7308080808",
+        "Sent Rs.15617.41 From HDFC Bank A/C *7061 To StanzaLiving On 02/08/25 Ref 521445275912 Not You? Call 18002586161/SMS BLOCK UPI to 7308080808",
+        "E-Mandate!Rs.199.00 will be deducted on 08/08/25, 00:00:00 For NETFLIX COM mandate UMN 17491e38d39a296ee063e8eee20aaaa9@okhdfcbank Maintain Balance -HDFC Bank ",
+        "Txn Rs.131.60 On HDFC Bank Card 9569 At 2306666639187-01@jiopay by UPI 785516412415 On 29-08 Not You? Call 18002586161/SMS BLOCK CC 9569 to 7308080808",
+        "Spent Rs.9959 On HDFC Bank Card 3131 At IBIBOGRO4609365 03M On 2025-08-23:22:27:57.Not You? To Block+Reissue Call 18002586161/SMS BLOCK CC 3131 to 7308080808",
+        "Sent Rs.49405.00 From HDFC Bank A/C *7061 To CRED Club On 28/08/25 Ref 560605934933 Not You? Call 18002586161/SMS BLOCK UPI to 7308080808 ",
+        "Sent Rs.60.00 From HDFC Bank A/C *7061 To PRASHANTH B V On 22/09/25 Ref 540649172655 Not You? Call 18002586161/SMS BLOCK UPI to 7308080808",
+        "Dear Priyam, your payment for Karagiri order KWIK007HRUQP4776314 could not be completed. Any amount if debited will get refunded within 4-7 days.Powered by Gokwik!",
+        
     ]
     for e in examples:
         print(predict_single(e, threshold=0.75))
